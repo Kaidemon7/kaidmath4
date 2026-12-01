@@ -1,0 +1,115 @@
+<!doctype html>
+<head>
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+  <meta charset="utf-8">
+  <meta name="author" content="dolphin club" />
+  <meta name="viewport" content="width=device-width">
+  <title></title>
+  <style>
+    html, body {
+      height: 100%;
+      padding: 0;
+      margin: 0;
+      background-image: linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+    #grad {
+  	  background-image: linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+	}
+	#box {
+	  position: absolute;
+	  bottom: 0px;
+	  right: 88px;
+	}
+	.bgGradient
+	{
+
+     background-image: linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+    background-image: -o-linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+    background-image: -moz-linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+    background-image: -webkit-linear-gradient(-45deg, rgba(3,3,1,1), rgba(19,20,31,1));
+    background-image: -ms-linear-gradient(-45deg, rgba(0,0,0,1), rgba(8,8,12,1));
+    background-size: cover; 
+    background-repeat: no-repeat;
+
+}
+@font-face {
+    font-family: raleway;
+    src: url(../fonts/Raleway-ExtraLight.ttf);
+}
+@font-face {
+    font-family: raleway-bold;
+    src: url(../fonts/Raleway-Regular.ttf);
+}
+	p {
+	  font-family: raleway, verdana, sans-serif;
+	  font-size: 24px;
+	  color: #ffffff;
+	  font-style: normal;
+	  font-weight: normal;
+	  font-variant: normal;
+	  letter-spacing: 0px;
+	  line-height: 24px;
+	  text-align: center;
+	  /*border-top:1px solid rgb(217, 217, 217);*/
+	  display: inline-block;
+	  padding-top:5px;
+	}
+	h1 {
+	  font-family: raleway, verdana, sans-serif;
+	  font-size: 5vh;
+	  color: #888888;
+	  font-style: normal;
+	  font-weight: normal;
+	  font-variant: normal;
+	  letter-spacing: 0px;
+	  line-height: 5vh;
+	  text-align: center;
+	  display: inline-block;
+	  margin: 0;
+	  border-left: 1px solid rgb(88, 88, 88);
+	  padding-top: 3px;
+	  padding-left: 18px;
+	}
+	h2 {
+	  font-family: raleway-bold, verdana, sans-serif;
+	  font-size: 2vh;
+	  color: #ccccbb;
+	  font-style: normal;
+	  font-weight: normal;
+	  font-variant: normal;
+	  letter-spacing: 0px;
+	  line-height: 5vh;
+	  text-align: center;
+	  display: inline-block;
+	  margin:0;
+	  /*border-left:1px solid rgb(88, 88, 88);*/
+	  /*padding-top:3px;*/
+	  /*padding-left:18px;*/
+	}
+	br {
+	   display: block;
+	   margin: -11px 0;
+	}
+	canvas {
+	  width: 100vw;
+	  height: 100vh;
+	  display: block;
+	}
+/*	* {
+	  cursor: none;
+	}*/
+  </style>
+  <meta http-equiv="refresh" content="0; url=https://www.linkedin.com/in/cheinrichs" />
+</head>
+<body class="bgGradient">
+	<a href="https://dolphinclub.website">
+		<img src="../img/logo/logo_rev3.png" style="position:fixed; right:8	vw; bottom:10vh; max-width:55vh; max-height:55vh; border:none;">
+	</a>
+</body>
